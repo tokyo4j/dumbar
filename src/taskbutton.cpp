@@ -22,6 +22,8 @@ TaskButton::TaskButton(Toplevel &toplevel, WorkspaceManager &workspaces, IconRes
     set_focus_on_click(false);
 
     m_icon.set_pixel_size(Config::kIconSize);
+    // Titles may contain newlines.
+    m_title.set_single_line_mode(true);
     m_title.set_ellipsize(Pango::EllipsizeMode::END);
     m_title.set_xalign(0);
     m_title.set_hexpand(true);
